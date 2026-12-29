@@ -14,7 +14,7 @@
 data/
 results/
 *.csv
-!source_comparison.csv
+
 *.png
 *.pdf
 *.tif
@@ -25,3 +25,18 @@ results/
 *.dat
 *.h5
 *.mat.*
+!requirements.txt
+__pycache__/
+*.pyc
+*.csv.gz
+*.npz
+*.npy
+*.json
+*.svg
+*.eps
+*.jpg
+*.jpeg
+processed/
+Waveform_Review/
+route_results/
+.venv/

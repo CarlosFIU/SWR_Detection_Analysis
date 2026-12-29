@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the article below when using these methods and identify the software commit."
+title: "Hippocampal sharp-wave ripple detection and analysis"
+type: software
+authors:
+  - family-names: Otero
+    given-names: Carlos
+repository-code: "https://github.com/CarlosFIU/SWR_Detection_Analysis"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "A conserved mammalian hippocampal navigation motif reconfigured for primate vision"
+  authors:
+    - family-names: Otero
+      given-names: Carlos
+    - family-names: Piza
+      given-names: Diego B.
+    - family-names: Aboutorabi
+      given-names: Ehsan
+    - family-names: Martinez-Trujillo
+      given-names: Julio C.
+    - family-names: Riera
+      given-names: Jorge
+  journal: iScience
+  year: 2026
+  doi: "10.1016/j.isci.2026.118512"

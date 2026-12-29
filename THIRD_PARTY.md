@@ -1,18 +1,16 @@
-# Dependencies and redistribution review
+# Third-party software
 
-This inventory describes the inspected local copies. Check the distribution for the version you install. The packages below are external dependencies. None is bundled in this snapshot.
+The project license covers original contributions. The five MATLAB tracking functions in [paper/tracking](paper/tracking/) come from [3Dmarms](https://github.com/DiegoPiza/3Dmarms) and retain the [Unlicense](paper/tracking/LICENSE).
 
-| Software | Used for | Review |
+Install these dependencies separately. Check the terms in the version you install.
+
+| Dependency | Purpose | Terms in the inspected copies |
 | --- | --- | --- |
-| [MATLAB](https://www.mathworks.com/products/matlab.html) and toolboxes | Numerical processing, fitting, plotting and optional parallel loops | Proprietary. Install separately with the required entitlements. |
-| [Customizable Natural-Order Sort](https://www.mathworks.com/matlabcentral/fileexchange/34464-customizable-natural-order-sort) by Stephen Cobeldick | The two automateLFPProcessing entry points call natsort to order channels | The local file credits Stephen Cobeldick, 2012–2023. Its corresponding redistribution notice could not be verified. Install the upstream package separately and run `which natsort -all` to check which version is active. Verify channel order before analyzing recordings. |
-| [Blackrock NPMK](https://github.com/BlackrockNeurotech/NPMK) | Reading Blackrock recordings | Local license.txt contains three-clause BSD terms, copyright 2020 Blackrock Microsystems, LLC. |
-| [EEGLAB](https://github.com/sccn/eeglab) | Preprocessing | The local 2023.0 core license contains two-clause BSD terms. Plugins have separate terms. |
-| [clean_rawdata](https://github.com/sccn/clean_rawdata) | The clean_artifacts function | The inspected plugin LICENSE contains GNU GPL v3. Check individual components and the installed version separately. |
-| [3Dmarms](https://github.com/DiegoPiza/3Dmarms) | Movement, head direction and maze display | The inspected LICENSE contains the Unlicense public-domain dedication. Place the checkout at `3Dmarms-main` in the data root or add its Low_level_functions and Plot_Gym folders to MATLAB. |
+| MATLAB and toolboxes | Signal filtering, wavelet display and quaternion operations | Proprietary MathWorks licenses |
+| [NPMK](https://github.com/BlackrockNeurotech/NPMK) | Read Blackrock data | BSD-3-Clause |
+| [EEGLAB](https://github.com/sccn/eeglab) | LFP preprocessing | BSD-2-Clause for the inspected core. Plugins have separate terms. |
+| [clean_rawdata](https://github.com/sccn/clean_rawdata) | Artifact handling | GPL v3 license text in the inspected plugin |
+| [Stephen Cobeldick's natsort](https://www.mathworks.com/matlabcentral/fileexchange/34464-customizable-natural-order-sort) | Channel ordering during paper preprocessing | Obtain separately under the upstream File Exchange terms. |
+| [Python dependencies](brush_laminar/requirements.txt) | Screening, plots and MAT export | Distributed independently by their maintainers under their respective licenses |
 
-The validation scripts also read external predictions and human annotations. No prediction models, training data or recordings are distributed. Group-developed FIU–Western code, including review and tracking helpers, needs author or institutional release clearance. No project-wide license has been selected. Availability of source files alone does not establish permission to redistribute them.
-
-## Release checklist
-
-Confirm rights with contributors, select licensing terms for the project and check any external input permissions.
+The repository has no grant of access to recordings, behavioral metadata or other research data.

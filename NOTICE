@@ -1,0 +1,10 @@
+Hippocampal sharp-wave ripple detection and analysis
+Carlos Otero and contributors
+
+Methods reference
+Otero C, Piza DB, Aboutorabi E, Martinez-Trujillo JC, Riera J.
+A conserved mammalian hippocampal navigation motif reconfigured for primate vision.
+iScience (2026), 118512. https://doi.org/10.1016/j.isci.2026.118512
+
+The tracking helpers in paper/tracking originate from Diego Piza's 3Dmarms project.
+Their original terms are included in paper/tracking/LICENSE.
