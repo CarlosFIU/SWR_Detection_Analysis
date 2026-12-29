@@ -11,3 +11,17 @@
 *.log
 .env
 .DS_Store
+data/
+results/
+*.csv
+!source_comparison.csv
+*.png
+*.pdf
+*.tif
+*.txt
+*.xls
+*.zip
+*.ns[1-9]
+*.dat
+*.h5
+*.mat.*
