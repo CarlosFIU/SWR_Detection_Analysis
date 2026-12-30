@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Otero
     given-names: Carlos
-repository-code: "https://github.com/CarlosFIU/SWR_Detection_Analysis"
+repository-code: "https://github.com/CarlosOteroBME/SWR_Detection_Analysis"
 license: Apache-2.0
 preferred-citation:
   type: article
