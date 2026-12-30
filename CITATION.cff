@@ -22,5 +22,8 @@ preferred-citation:
     - family-names: Riera
       given-names: Jorge
   journal: iScience
-  year: 2026
+  year: 2027
+  volume: 30
+  issue: 1
+  start: 118512
   doi: "10.1016/j.isci.2026.118512"

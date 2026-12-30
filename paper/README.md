@@ -1,10 +1,10 @@
 # SWR detection and behavioral states
 
-This workflow follows the experimental methodology of [Otero et al., iScience (2026)](https://doi.org/10.1016/j.isci.2026.118512). It uses the laboratory's 1 kHz MATLAB detector. The parameter table describes what the implementation does. The batch uses a 300 Hz low-pass and five-second reference windows, whereas the written methods describe a 250 Hz low-pass and whole-record normalization.
+This workflow follows the experimental methodology of [Otero et al., iScience (2027)](https://doi.org/10.1016/j.isci.2026.118512). It uses the laboratory's 1 kHz MATLAB detector. The parameter table describes what the implementation does. The batch uses a 300 Hz low-pass and five-second reference windows, whereas the written methods describe a 250 Hz low-pass and whole-record normalization.
 
 ## Start in MATLAB
 
-Use MATLAB R2024b with Signal Processing Toolbox. Manual review needs Wavelet Toolbox. Tracking requires a MATLAB installation providing quaternion and dist. See [dependencies](../THIRD_PARTY.md).
+The detector was tested with MATLAB R2024b and Signal Processing Toolbox. For `batchSWRDetection`, also install Statistics and Machine Learning Toolbox for the amplitude plots (`boxplot`). Manual review requires Wavelet Toolbox (`cwt`). Behavioral state analysis requires Deep Learning Toolbox (`dist`) and a MATLAB installation providing `quaternion`. See [dependencies](../THIRD_PARTY.md).
 
 Open MATLAB in this folder. Run the synthetic detector check without recordings.
 
